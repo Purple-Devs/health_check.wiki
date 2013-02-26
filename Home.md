@@ -1,3 +1,3 @@
 Welcome to the health_check wiki!
 
-* [Ajax Example](AjaxExample) 
+* [Ajax Example](Ajax-Example) - Example of calling health_check using jQuery.ajax
