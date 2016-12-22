@@ -4,7 +4,7 @@
 2. Install health_check gem,
 3. run the rails server,
 4. Browse to the file, eg http://localhost:3000/ajax_example.html,
-5. Click on the two dynamic links to trigger the ajax call, and voew the results
+5. Click on the two dynamic links to trigger the ajax call, and view the results
 
 ## contents of RAILS_ROOT/public/ajax_example.html
 
